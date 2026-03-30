@@ -1,0 +1,631 @@
+2026-03-30 12:04:41,825 [INFO] IDS-Engine: IDS Engine initialized successfully.
+2026-03-30 12:04:41,825 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:5000
+2026-03-30 12:04:41,825 [INFO] IDS-Capture: Packet capture simulator started.
+2026-03-30 12:04:41,840 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 192.168.1.1:5000
+2026-03-30 12:04:41,840 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 10.0.0.1:53
+2026-03-30 12:04:41,840 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:3000
+2026-03-30 12:04:41,840 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 192.168.1.1:22
+2026-03-30 12:04:41,856 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 172.16.0.1:443
+2026-03-30 12:04:41,856 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 1337 (possible backdoor/C2) | 192.168.56.101 -> 192.168.1.1:1337
+2026-03-30 12:04:41,998 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:443
+2026-03-30 12:04:42,000 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 192.168.1.1:22
+2026-03-30 12:04:42,002 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 10.0.0.1:443
+2026-03-30 12:04:42,004 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:80
+2026-03-30 12:04:42,006 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 10.0.0.1:3000
+2026-03-30 12:04:42,121 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 172.16.0.1:22
+2026-03-30 12:04:42,241 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:5000
+2026-03-30 12:04:42,243 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 10.0.0.1:22
+2026-03-30 12:04:42,248 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:5000
+2026-03-30 12:04:42,248 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 10.0.0.1:22
+2026-03-30 12:04:42,352 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 172.16.0.1:3000
+2026-03-30 12:04:42,354 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 172.16.0.1:22
+2026-03-30 12:04:42,472 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 192.168.1.1:8080
+2026-03-30 12:04:42,919 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.6:5000
+2026-03-30 12:04:42,919 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-30 12:04:42,976 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:80
+2026-03-30 12:04:42,978 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 10.0.0.1:5000
+2026-03-30 12:04:43,078 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:3000
+2026-03-30 12:04:43,078 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:8080
+2026-03-30 12:04:43,078 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:8080
+2026-03-30 12:04:43,338 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 203.0.113.42 -> 10.0.0.1:6875
+2026-03-30 12:04:43,361 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 32 pps from 203.0.113.42 (3.0x above baseline 10.4) | 203.0.113.42 -> 10.0.0.1:47236
+2026-03-30 12:04:43,435 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:443
+2026-03-30 12:04:43,506 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 192.168.1.1:53
+2026-03-30 12:04:43,654 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:8080
+2026-03-30 12:04:44,010 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 10.0.0.1:5000
+2026-03-30 12:04:45,216 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 4444 (possible backdoor/C2) | 192.168.1.100 -> 192.168.1.1:4444
+2026-03-30 12:04:45,640 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.56.101 -> 172.16.0.1:48764
+2026-03-30 12:04:46,356 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 46 pps from 192.168.56.101 (3.0x above baseline 10.1) | 192.168.56.101 -> 10.0.0.1:22
+2026-03-30 12:04:46,365 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.56.101 -> 10.0.0.1:22
+2026-03-30 12:04:46,953 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 10.0.0.1:22
+2026-03-30 12:04:47,089 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 172.16.0.1:80
+2026-03-30 12:04:47,089 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:443
+2026-03-30 12:04:47,089 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:8080
+2026-03-30 12:04:47,158 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 192.168.1.1:8080
+2026-03-30 12:04:47,158 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 172.16.0.1:8080
+2026-03-30 12:04:47,236 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 10.0.0.1:443
+2026-03-30 12:04:47,303 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 10.0.0.1:443
+2026-03-30 12:04:47,303 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 172.16.0.1:443
+2026-03-30 12:04:47,493 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:80
+2026-03-30 12:04:47,496 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 10.0.0.1:53
+2026-03-30 12:04:47,622 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:22
+2026-03-30 12:04:47,622 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 192.168.1.1:443
+2026-03-30 12:04:47,622 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:5000
+2026-03-30 12:04:47,622 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:80
+2026-03-30 12:04:47,992 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:5000
+2026-03-30 12:04:48,236 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:3000
+2026-03-30 12:04:48,373 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 192.168.1.1:5000
+2026-03-30 12:04:48,516 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:80
+2026-03-30 12:04:48,661 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:53
+2026-03-30 12:04:48,741 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 172.16.0.1:443
+2026-03-30 12:04:48,741 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:53
+2026-03-30 12:04:48,770 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 203.0.113.42 -> 10.0.0.1:25911
+2026-03-30 12:04:48,800 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 32 pps from 203.0.113.42 (3.0x above baseline 10.4) | 203.0.113.42 -> 10.0.0.1:38287
+2026-03-30 12:04:48,950 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 10.0.0.1:80
+2026-03-30 12:04:49,292 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 192.168.1.1:3000
+2026-03-30 12:04:49,437 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 192.168.1.1:53
+2026-03-30 12:04:49,658 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 10.0.0.1:8080
+2026-03-30 12:04:49,895 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 172.16.0.1:3000
+2026-03-30 12:04:50,377 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:3000
+2026-03-30 12:04:50,833 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.1.100 -> 172.16.0.1:22598
+2026-03-30 12:04:50,870 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 32 pps from 192.168.1.100 (3.0x above baseline 10.4) | 192.168.1.100 -> 172.16.0.1:55330
+2026-03-30 12:04:51,306 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.56.101 -> 10.0.0.1:37391
+2026-03-30 12:04:52,193 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 192.168.1.1:443
+2026-03-30 12:04:52,193 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 172.16.0.1:22
+2026-03-30 12:04:52,277 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 10.0.0.1:22
+2026-03-30 12:04:52,600 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:3000
+2026-03-30 12:04:52,600 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:22
+2026-03-30 12:04:52,600 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 192.168.1.1:8080
+2026-03-30 12:04:52,663 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:443
+2026-03-30 12:04:52,663 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 10.0.0.1:5000
+2026-03-30 12:04:52,663 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 10.0.0.1:5000
+2026-03-30 12:04:52,784 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:22
+2026-03-30 12:04:53,002 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:80
+2026-03-30 12:04:53,096 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 10.0.0.1:443
+2026-03-30 12:04:53,234 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.1.14 -> 192.168.1.1:22
+2026-03-30 12:04:53,336 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 192.168.1.1:443
+2026-03-30 12:04:53,408 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:53
+2026-03-30 12:04:53,411 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 10.0.0.1:8080
+2026-03-30 12:04:53,419 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 10.0.0.1:80
+2026-03-30 12:04:53,747 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:8080
+2026-03-30 12:04:53,747 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:8080
+2026-03-30 12:04:54,017 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 10.0.0.1:443
+2026-03-30 12:04:54,017 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:5000
+2026-03-30 12:04:54,017 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.56.101 -> 192.168.1.1:725
+2026-03-30 12:04:54,175 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:8080
+2026-03-30 12:04:54,254 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 10.10.10.5 -> 172.16.0.1:40824
+2026-03-30 12:04:54,293 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 31 pps from 10.10.10.5 (3.0x above baseline 10.1) | 10.10.10.5 -> 172.16.0.1:11576
+2026-03-30 12:04:54,481 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:3000
+2026-03-30 12:04:54,519 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 172.16.0.1:443
+2026-03-30 12:04:55,103 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 192.168.1.1:22
+2026-03-30 12:04:55,235 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 172.16.0.1:80
+2026-03-30 12:04:55,439 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 10.0.0.1:22
+2026-03-30 12:04:56,037 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 10.0.0.1:80
+2026-03-30 12:04:56,110 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 192.168.1.1:3000
+2026-03-30 12:04:56,661 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.1.100 -> 192.168.1.1:467
+2026-03-30 12:04:57,669 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.56.101 -> 172.16.0.1:54516
+2026-03-30 12:04:57,699 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 32 pps from 192.168.56.101 (3.0x above baseline 10.3) | 192.168.56.101 -> 172.16.0.1:969
+2026-03-30 12:04:57,823 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 192.168.1.1:53
+2026-03-30 12:04:57,903 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 192.168.1.1:443
+2026-03-30 12:04:57,903 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 172.16.0.1:3000
+2026-03-30 12:04:57,903 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 192.168.1.1:80
+2026-03-30 12:04:57,903 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 10.0.0.1:80
+2026-03-30 12:04:58,033 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 192.168.1.1:80
+2026-03-30 12:04:58,035 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:80
+2026-03-30 12:04:58,268 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 10.0.0.1:80
+2026-03-30 12:04:58,450 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 10.0.0.1:8080
+2026-03-30 12:04:58,451 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 172.16.0.1:8080
+2026-03-30 12:04:58,451 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:80
+2026-03-30 12:04:58,451 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 9999 (possible backdoor/C2) | 203.0.113.42 -> 192.168.1.1:9999
+2026-03-30 12:04:58,956 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:53
+2026-03-30 12:04:59,054 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:8080
+2026-03-30 12:04:59,054 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 10.0.0.1:3000
+2026-03-30 12:04:59,207 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:8080
+2026-03-30 12:04:59,211 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 172.16.0.1:443
+2026-03-30 12:04:59,299 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:5000
+2026-03-30 12:04:59,552 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 192.168.1.1:3000
+2026-03-30 12:04:59,669 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.1.100 -> 172.16.0.1:22
+2026-03-30 12:05:00,003 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:5000
+2026-03-30 12:05:00,157 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:5000
+2026-03-30 12:05:00,217 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 10.0.0.1:22
+2026-03-30 12:05:00,221 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 172.16.0.1:80
+2026-03-30 12:05:00,318 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 172.16.0.1:443
+2026-03-30 12:05:00,432 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 192.168.1.1:80
+2026-03-30 12:05:00,511 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:80
+2026-03-30 12:05:00,712 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 4444 (possible backdoor/C2) | 10.10.10.5 -> 10.0.0.1:4444
+2026-03-30 12:05:01,085 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 10.0.0.1:5000
+2026-03-30 12:05:01,311 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 10.0.0.1:80
+2026-03-30 12:05:01,645 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 203.0.113.42 -> 172.16.0.1:720
+2026-03-30 12:05:01,887 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 172.16.0.1:3000
+2026-03-30 12:05:02,655 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:02] "GET / HTTP/1.1" 200 -
+2026-03-30 12:05:02,993 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 192.168.1.1:22
+2026-03-30 12:05:03,321 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 192.168.1.1:443
+2026-03-30 12:05:03,325 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:8080
+2026-03-30 12:05:03,543 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 192.168.1.1:80
+2026-03-30 12:05:03,551 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 172.16.0.1:53
+2026-03-30 12:05:03,707 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 31337 (possible backdoor/C2) | 10.0.0.50 -> 172.16.0.1:31337
+2026-03-30 12:05:03,803 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:03] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:03,819 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:03] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:03,853 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:80
+2026-03-30 12:05:04,022 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:443
+2026-03-30 12:05:04,114 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:04] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:04,169 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:3000
+2026-03-30 12:05:04,171 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 10.0.0.1:22
+2026-03-30 12:05:04,235 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 172.16.0.1:8080
+2026-03-30 12:05:04,239 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 10.0.0.1:53
+2026-03-30 12:05:04,384 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-30 12:05:04,390 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 10.0.0.1:443
+2026-03-30 12:05:04,468 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:3000
+2026-03-30 12:05:04,469 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:5000
+2026-03-30 12:05:04,700 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 192.168.1.1:53
+2026-03-30 12:05:04,791 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:443
+2026-03-30 12:05:05,040 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 12345 (possible backdoor/C2) | 172.16.0.99 -> 10.0.0.1:12345
+2026-03-30 12:05:05,184 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 10.0.0.1:80
+2026-03-30 12:05:05,293 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 172.16.0.1:443
+2026-03-30 12:05:05,309 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:05] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:05,350 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:05] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:05,362 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:05] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:05,411 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 172.16.0.1:22
+2026-03-30 12:05:05,419 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 8888 (possible backdoor/C2) | 192.168.1.4 -> 10.0.0.1:3000
+2026-03-30 12:05:05,534 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 10.0.0.1:22
+2026-03-30 12:05:05,534 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 192.168.1.1:443
+2026-03-30 12:05:05,551 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:53
+2026-03-30 12:05:06,057 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 192.168.1.1:3000
+2026-03-30 12:05:06,144 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:443
+2026-03-30 12:05:06,198 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:06] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:06,355 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:3000
+2026-03-30 12:05:06,516 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:06] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:06,516 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:06] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:06,774 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 192.168.1.1:8080
+2026-03-30 12:05:06,970 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 172.16.0.1:8080
+2026-03-30 12:05:06,972 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.56.101 -> 192.168.1.1:671
+2026-03-30 12:05:07,120 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:8080
+2026-03-30 12:05:07,220 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 203.0.113.42 -> 172.16.0.1:240
+2026-03-30 12:05:07,724 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:07] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:07,724 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:07] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:07,739 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:07] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:08,466 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:80
+2026-03-30 12:05:08,594 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 10.0.0.1:5000
+2026-03-30 12:05:08,610 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:08] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:08,886 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:443
+2026-03-30 12:05:08,913 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:08] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:08,913 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:08] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:09,138 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 192.168.1.1:5000
+2026-03-30 12:05:09,265 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 192.168.1.1:5000
+2026-03-30 12:05:09,265 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:80
+2026-03-30 12:05:09,265 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:8080
+2026-03-30 12:05:09,574 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:22
+2026-03-30 12:05:09,831 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:53
+2026-03-30 12:05:09,898 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 10.0.0.1:443
+2026-03-30 12:05:09,898 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 10.0.0.1:443
+2026-03-30 12:05:09,925 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.56.101 -> 192.168.1.1:22
+2026-03-30 12:05:10,031 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:22
+2026-03-30 12:05:10,122 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:10] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:10,138 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:10] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:10,146 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:10] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:10,373 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 172.16.0.1:80
+2026-03-30 12:05:10,381 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:5000
+2026-03-30 12:05:10,388 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 192.168.1.1:22
+2026-03-30 12:05:10,475 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 10.0.0.1:3000
+2026-03-30 12:05:10,704 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 192.168.1.1:5000
+2026-03-30 12:05:10,877 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.1.25 -> 172.16.0.1:22
+2026-03-30 12:05:10,877 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 172.16.0.1:22
+2026-03-30 12:05:10,978 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:443
+2026-03-30 12:05:11,005 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:11] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:11,158 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:80
+2026-03-30 12:05:11,227 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 10.0.0.1:443
+2026-03-30 12:05:11,310 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:11] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:11,330 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 172.16.0.1:5000
+2026-03-30 12:05:11,330 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:11] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:11,346 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 192.168.1.1:22
+2026-03-30 12:05:11,356 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:80
+2026-03-30 12:05:11,768 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 10.0.0.1:8080
+2026-03-30 12:05:12,247 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 10.0.0.1:80
+2026-03-30 12:05:12,247 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 192.168.1.1:3000
+2026-03-30 12:05:12,521 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:12] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:12,528 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:12] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:12,548 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:12] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:12,933 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.1.100 -> 192.168.1.1:53442
+2026-03-30 12:05:12,972 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 31 pps from 192.168.1.100 (3.0x above baseline 10.1) | 192.168.1.100 -> 192.168.1.1:16275
+2026-03-30 12:05:13,208 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 172.16.0.99 -> 172.16.0.1:22
+2026-03-30 12:05:13,413 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:13] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:13,723 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:13] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:13,727 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:13] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:14,187 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 192.168.1.1:80
+2026-03-30 12:05:14,191 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:22
+2026-03-30 12:05:14,203 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 10.0.0.50 -> 172.16.0.1:317
+2026-03-30 12:05:14,307 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:53
+2026-03-30 12:05:14,311 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 192.168.1.1:5000
+2026-03-30 12:05:14,566 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 10.0.0.1:53
+2026-03-30 12:05:14,702 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 172.16.0.1:443
+2026-03-30 12:05:14,702 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:8080
+2026-03-30 12:05:14,908 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:53
+2026-03-30 12:05:14,920 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:14] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:14,935 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:14] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:14,951 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:14] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:14,994 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 10.0.0.1:5000
+2026-03-30 12:05:15,095 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 203.0.113.42 -> 10.0.0.1:22
+2026-03-30 12:05:15,360 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:22
+2026-03-30 12:05:15,798 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:15] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:15,813 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 172.16.0.1:8080
+2026-03-30 12:05:15,813 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 172.16.0.1:22
+2026-03-30 12:05:15,948 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:5000
+2026-03-30 12:05:16,013 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 172.16.0.1:80
+2026-03-30 12:05:16,122 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:16] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:16,137 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:16] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:16,249 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:443
+2026-03-30 12:05:16,251 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:53
+2026-03-30 12:05:16,486 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 172.16.0.1:53
+2026-03-30 12:05:16,486 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 172.16.0.1:8080
+2026-03-30 12:05:16,500 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:53
+2026-03-30 12:05:16,508 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:53
+2026-03-30 12:05:16,652 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 16 attempts in 10s | 192.168.56.101 -> 10.0.0.1:22
+2026-03-30 12:05:16,972 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:8080
+2026-03-30 12:05:16,972 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 10.0.0.1:443
+2026-03-30 12:05:17,099 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:8080
+2026-03-30 12:05:17,334 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:17] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:17,342 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:17] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:17,342 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:17] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:17,634 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:53
+2026-03-30 12:05:17,939 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:8080
+2026-03-30 12:05:18,087 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:5000
+2026-03-30 12:05:18,215 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:18] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:18,217 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:22
+2026-03-30 12:05:18,534 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:18] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:18,540 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:18] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:18,852 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:80
+2026-03-30 12:05:19,399 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:80
+2026-03-30 12:05:19,399 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 10.0.0.1:80
+2026-03-30 12:05:19,481 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 192.168.1.1:5000
+2026-03-30 12:05:19,481 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 10.0.0.1:8080
+2026-03-30 12:05:19,736 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:19] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:19,745 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:19] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:19,761 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:19] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:19,950 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 10.10.10.5 -> 192.168.1.1:803
+2026-03-30 12:05:20,081 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:5000
+2026-03-30 12:05:20,215 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:8080
+2026-03-30 12:05:20,218 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 10.0.0.1:443
+2026-03-30 12:05:20,386 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:5000
+2026-03-30 12:05:20,608 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:20] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:20,733 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:22
+2026-03-30 12:05:20,914 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:20] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:20,929 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:20] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:21,209 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 10.0.0.1:8080
+2026-03-30 12:05:21,219 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:22
+2026-03-30 12:05:21,570 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 10.0.0.1:3000
+2026-03-30 12:05:21,580 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 172.16.0.1:8080
+2026-03-30 12:05:21,580 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 192.168.1.1:8080
+2026-03-30 12:05:21,715 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 172.16.0.1:8080
+2026-03-30 12:05:21,842 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:80
+2026-03-30 12:05:21,970 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 192.168.1.1:8080
+2026-03-30 12:05:22,052 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 10.0.0.1:22
+2026-03-30 12:05:22,115 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:22] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:22,128 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:22] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:22,128 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:22] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:22,181 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 192.168.1.1:22
+2026-03-30 12:05:22,346 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 172.16.0.1:443
+2026-03-30 12:05:22,452 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 172.16.0.1:3000
+2026-03-30 12:05:22,862 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 10.0.0.1:53
+2026-03-30 12:05:22,862 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 172.16.0.1:53
+2026-03-30 12:05:22,968 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 15 attempts in 10s | 172.16.0.99 -> 172.16.0.1:22
+2026-03-30 12:05:23,003 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:23] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:23,141 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:8080
+2026-03-30 12:05:23,217 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:3000
+2026-03-30 12:05:23,285 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:8080
+2026-03-30 12:05:23,316 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:23] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:23,332 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:23] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:23,664 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 10.0.0.50 -> 172.16.0.1:22
+2026-03-30 12:05:24,007 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 10.10.10.5 -> 10.0.0.1:30411
+2026-03-30 12:05:24,151 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:53
+2026-03-30 12:05:24,361 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 33 pps from 10.10.10.5 (3.0x above baseline 10.5) | 10.10.10.5 -> 172.16.0.1:34319
+2026-03-30 12:05:24,526 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:24] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:24,550 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:24] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:24,567 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:24] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:24,773 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:3000
+2026-03-30 12:05:24,887 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:8080
+2026-03-30 12:05:25,056 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 10.0.0.50 -> 172.16.0.1:1000
+2026-03-30 12:05:25,192 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:53
+2026-03-30 12:05:25,407 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:25] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:25,682 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 172.16.0.1:53
+2026-03-30 12:05:25,684 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:53
+2026-03-30 12:05:25,745 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:25] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:25,760 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:25] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:25,835 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 192.168.1.1:3000
+2026-03-30 12:05:26,178 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 10.0.0.1:80
+2026-03-30 12:05:26,189 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 1337 (possible backdoor/C2) | 192.168.1.100 -> 172.16.0.1:1337
+2026-03-30 12:05:26,491 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 10.0.0.1:8080
+2026-03-30 12:05:26,491 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 23 attempts in 10s | 192.168.56.101 -> 10.0.0.1:22
+2026-03-30 12:05:26,603 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 172.16.0.1:8080
+2026-03-30 12:05:26,732 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 10.0.0.1:3000
+2026-03-30 12:05:26,920 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:26] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:26,920 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:26] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:26,935 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:26] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:27,000 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 172.16.0.1:80
+2026-03-30 12:05:27,004 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 192.168.1.1:5000
+2026-03-30 12:05:27,117 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 192.168.1.1:443
+2026-03-30 12:05:27,237 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 10.0.0.1:8080
+2026-03-30 12:05:27,500 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 192.168.1.1:8080
+2026-03-30 12:05:27,569 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 172.16.0.1:53
+2026-03-30 12:05:27,569 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:443
+2026-03-30 12:05:27,681 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 192.168.1.1:8080
+2026-03-30 12:05:27,681 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:80
+2026-03-30 12:05:27,793 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:27] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:27,866 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 172.16.0.1:5000
+2026-03-30 12:05:28,005 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:22
+2026-03-30 12:05:28,005 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 192.168.1.1:53
+2026-03-30 12:05:28,005 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 192.168.1.1:3000
+2026-03-30 12:05:28,133 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:28] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:28,139 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:28] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:28,189 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:80
+2026-03-30 12:05:28,286 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 21 attempts in 10s | 172.16.0.99 -> 192.168.1.1:22
+2026-03-30 12:05:29,119 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:5000
+2026-03-30 12:05:29,197 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:80
+2026-03-30 12:05:29,302 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 10.0.0.1:3000
+2026-03-30 12:05:29,320 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:29] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:29,325 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:29] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:29,335 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:29] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:30,199 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:30] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:30,525 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:30] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:30,530 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:30] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:30,636 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 172.16.0.1:5000
+2026-03-30 12:05:30,669 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 203.0.113.42 -> 10.0.0.1:22
+2026-03-30 12:05:30,959 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 172.16.0.1:8080
+2026-03-30 12:05:30,961 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:5000
+2026-03-30 12:05:30,961 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 192.168.1.1:8080
+2026-03-30 12:05:31,183 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 10.0.0.1:443
+2026-03-30 12:05:31,231 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.56.101 -> 172.16.0.1:52980
+2026-03-30 12:05:31,269 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 32 pps from 192.168.56.101 (3.0x above baseline 10.1) | 192.168.56.101 -> 172.16.0.1:7940
+2026-03-30 12:05:31,369 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:5000
+2026-03-30 12:05:31,479 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.56.101 -> 172.16.0.1:576
+2026-03-30 12:05:31,645 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 192.168.1.1:8080
+2026-03-30 12:05:31,645 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:8080
+2026-03-30 12:05:31,716 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:31] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:31,716 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:31] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:31,731 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:31] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:31,883 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:8080
+2026-03-30 12:05:32,340 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:443
+2026-03-30 12:05:32,571 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 10.0.0.1:5000
+2026-03-30 12:05:32,574 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 192.168.1.1:53
+2026-03-30 12:05:32,586 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 10.0.0.1:443
+2026-03-30 12:05:32,613 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:32] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:32,724 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 10.0.0.1:53
+2026-03-30 12:05:32,727 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:443
+2026-03-30 12:05:32,852 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 192.168.1.1:443
+2026-03-30 12:05:32,946 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:32] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:32,946 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:32] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:33,047 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:8080
+2026-03-30 12:05:33,052 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 10.0.0.1:8080
+2026-03-30 12:05:33,353 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 10.0.0.1:3000
+2026-03-30 12:05:33,484 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 192.168.1.1:5000
+2026-03-30 12:05:33,501 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:5000
+2026-03-30 12:05:33,755 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 172.16.0.1:22
+2026-03-30 12:05:33,846 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:8080
+2026-03-30 12:05:33,874 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 10.0.0.50 -> 192.168.1.1:22
+2026-03-30 12:05:34,128 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:34] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:34,146 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:34] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:34,146 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:34] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:34,196 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 192.168.1.1:8080
+2026-03-30 12:05:34,398 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:80
+2026-03-30 12:05:34,502 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 192.168.1.1:8080
+2026-03-30 12:05:34,515 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:5000
+2026-03-30 12:05:35,007 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:35] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:35,035 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:80
+2026-03-30 12:05:35,310 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:35] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:35,326 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:35] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:35,834 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 172.16.0.1:5000
+2026-03-30 12:05:36,333 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 192.168.1.1:5000
+2026-03-30 12:05:36,484 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:22
+2026-03-30 12:05:36,515 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:36] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:36,527 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:36] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:36,527 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:36] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:36,626 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:3000
+2026-03-30 12:05:36,883 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 10.0.0.1:53
+2026-03-30 12:05:36,990 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:5000
+2026-03-30 12:05:37,155 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 172.16.0.1:22
+2026-03-30 12:05:37,162 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 9999 (possible backdoor/C2) | 203.0.113.42 -> 172.16.0.1:9999
+2026-03-30 12:05:37,280 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:80
+2026-03-30 12:05:37,415 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:37] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:37,550 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:80
+2026-03-30 12:05:37,696 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 192.168.1.1:80
+2026-03-30 12:05:37,727 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:37] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:37,743 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:37] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:37,816 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 172.16.0.1:8080
+2026-03-30 12:05:37,895 [INFO] IDS-Capture: Attack injected: brute_force | 192.168.1.100 -> 172.16.0.1
+2026-03-30 12:05:37,895 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:37] "POST /api/inject HTTP/1.1" 200 -
+2026-03-30 12:05:37,986 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.1.100 -> 172.16.0.1:22
+2026-03-30 12:05:38,311 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:443
+2026-03-30 12:05:38,596 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:8080
+2026-03-30 12:05:38,596 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 192.168.1.1:443
+2026-03-30 12:05:38,612 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 192.168.1.1:22
+2026-03-30 12:05:38,736 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 192.168.1.1:8080
+2026-03-30 12:05:38,828 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 10.0.0.1:53
+2026-03-30 12:05:38,910 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:38] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:38,927 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:38] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:38,942 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:38] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:39,099 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 10.0.0.1:80
+2026-03-30 12:05:39,172 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 192.168.1.1:5000
+2026-03-30 12:05:39,197 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 10.0.0.1:22
+2026-03-30 12:05:39,362 [INFO] IDS-Capture: Attack injected: brute_force | 192.168.1.100 -> 172.16.0.1
+2026-03-30 12:05:39,365 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:39] "POST /api/inject HTTP/1.1" 200 -
+2026-03-30 12:05:39,567 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 172.16.0.1:22
+2026-03-30 12:05:39,567 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 172.16.0.1:3000
+2026-03-30 12:05:39,567 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 172.16.0.99 -> 172.16.0.1:642
+2026-03-30 12:05:39,640 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 172.16.0.1:3000
+2026-03-30 12:05:39,714 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 192.168.1.1:3000
+2026-03-30 12:05:39,714 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:443
+2026-03-30 12:05:40,107 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:40] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:40,138 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:40] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:40,138 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:40] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:40,631 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:3000
+2026-03-30 12:05:40,835 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 10.10.10.5 -> 10.0.0.1:424
+2026-03-30 12:05:40,909 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 172.16.0.1:22
+2026-03-30 12:05:40,999 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:40] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:41,132 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 172.16.0.1:443
+2026-03-30 12:05:41,132 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 192.168.1.1:8080
+2026-03-30 12:05:41,317 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:41] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:41,364 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:41] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:41,395 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 203.0.113.42 -> 172.16.0.1:60958
+2026-03-30 12:05:41,484 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 31 pps from 203.0.113.42 (3.0x above baseline 10.2) | 203.0.113.42 -> 172.16.0.1:44592
+2026-03-30 12:05:41,815 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:3000
+2026-03-30 12:05:41,815 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 12345 (possible backdoor/C2) | 172.16.0.99 -> 10.0.0.1:12345
+2026-03-30 12:05:42,098 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 10.0.0.1:80
+2026-03-30 12:05:42,241 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 172.16.0.1:3000
+2026-03-30 12:05:42,530 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 172.16.0.1:5000
+2026-03-30 12:05:42,618 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 172.16.0.1:53
+2026-03-30 12:05:42,638 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:42] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:42,653 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:42] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:42,669 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:42] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:43,063 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:80
+2026-03-30 12:05:43,428 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 10.0.0.1:5000
+2026-03-30 12:05:43,562 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 172.16.0.1:22
+2026-03-30 12:05:43,562 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 172.16.0.1:8080
+2026-03-30 12:05:43,809 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:53
+2026-03-30 12:05:43,951 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:3000
+2026-03-30 12:05:43,951 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:443
+2026-03-30 12:05:44,193 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 172.16.0.1:5000
+2026-03-30 12:05:44,196 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 10.0.0.1:22
+2026-03-30 12:05:44,255 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 192.168.1.1:22
+2026-03-30 12:05:44,255 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 172.16.0.1:3000
+2026-03-30 12:05:44,333 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:44] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:44,363 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 10.0.0.1:443
+2026-03-30 12:05:44,597 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 172.16.0.1:8080
+2026-03-30 12:05:44,653 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:44] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:44,669 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:44] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:44,843 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 172.16.0.1:5000
+2026-03-30 12:05:44,843 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 172.16.0.1:22
+2026-03-30 12:05:45,299 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 172.16.0.1:80
+2026-03-30 12:05:45,355 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:45] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:45,357 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:45] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:45,357 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:3000
+2026-03-30 12:05:45,408 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:45] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:45,719 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 203.0.113.42 -> 10.0.0.1:22
+2026-03-30 12:05:45,810 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:45] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:45,896 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 10.0.0.1:8080
+2026-03-30 12:05:46,028 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 10.0.0.1:5000
+2026-03-30 12:05:46,110 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:46] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:46,110 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:46] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:46,263 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 10.0.0.1:443
+2026-03-30 12:05:46,336 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:80
+2026-03-30 12:05:46,753 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 172.16.0.1:3000
+2026-03-30 12:05:46,760 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:443
+2026-03-30 12:05:47,167 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 192.168.1.1:22
+2026-03-30 12:05:47,327 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:47] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:47,327 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:47] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:47,343 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:47] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:47,399 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 192.168.1.1:5000
+2026-03-30 12:05:47,506 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 10.10.10.5 -> 10.0.0.1:22
+2026-03-30 12:05:47,654 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 10.0.0.1:443
+2026-03-30 12:05:48,030 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 172.16.0.1:8080
+2026-03-30 12:05:48,037 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 10.0.0.1:53
+2026-03-30 12:05:48,211 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:48] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:48,526 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:48] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:48,526 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:48] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:48,652 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:53
+2026-03-30 12:05:48,668 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 172.16.0.1:22
+2026-03-30 12:05:49,048 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 172.16.0.1:80
+2026-03-30 12:05:49,273 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 1337 (possible backdoor/C2) | 10.0.0.50 -> 10.0.0.1:1337
+2026-03-30 12:05:49,335 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.56.101 -> 192.168.1.1:1013
+2026-03-30 12:05:49,486 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 10.0.0.1:80
+2026-03-30 12:05:49,486 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 10.0.0.1:443
+2026-03-30 12:05:49,486 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 28 unique ports in 5s | 203.0.113.42 -> 172.16.0.1:924
+2026-03-30 12:05:49,486 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 203.0.113.42 -> 172.16.0.1:924
+2026-03-30 12:05:49,580 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 192.168.1.1:3000
+2026-03-30 12:05:49,580 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 192.168.1.1:22
+2026-03-30 12:05:49,580 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:3000
+2026-03-30 12:05:49,714 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:49] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:49,720 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:49] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:49,737 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:49] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:49,750 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 192.168.1.1:53
+2026-03-30 12:05:50,030 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 10.0.0.1:3000
+2026-03-30 12:05:50,234 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 192.168.1.1:3000
+2026-03-30 12:05:50,384 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 172.16.0.1:8080
+2026-03-30 12:05:50,562 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 192.168.1.1:5000
+2026-03-30 12:05:50,593 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 10.10.10.5 -> 192.168.1.1:58028
+2026-03-30 12:05:50,607 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:50] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:50,642 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 31 pps from 10.10.10.5 (3.0x above baseline 10.0) | 10.10.10.5 -> 192.168.1.1:31732
+2026-03-30 12:05:50,712 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 172.16.0.1:3000
+2026-03-30 12:05:50,716 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:80
+2026-03-30 12:05:50,917 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:50] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:50,921 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:50] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:51,325 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 192.168.1.1:22
+2026-03-30 12:05:51,597 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 172.16.0.1:443
+2026-03-30 12:05:51,597 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 31337 (possible backdoor/C2) | 192.168.1.100 -> 172.16.0.1:31337
+2026-03-30 12:05:51,703 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 10.0.0.1:3000
+2026-03-30 12:05:51,705 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 192.168.1.1:8080
+2026-03-30 12:05:51,803 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 172.16.0.1:53
+2026-03-30 12:05:51,803 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 12345 (possible backdoor/C2) | 192.168.56.101 -> 192.168.1.1:12345
+2026-03-30 12:05:52,107 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:52] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:52,107 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:52] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:52,126 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:52] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:52,246 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 10.0.0.1:8080
+2026-03-30 12:05:52,415 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 192.168.1.1:8080
+2026-03-30 12:05:52,568 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 10.0.0.1:443
+2026-03-30 12:05:52,568 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 10.0.0.1:80
+2026-03-30 12:05:52,952 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:443
+2026-03-30 12:05:52,998 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:52] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:53,219 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 10.0.0.1:80
+2026-03-30 12:05:53,314 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:53] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:53,314 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:53] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:53,353 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 172.16.0.1:80
+2026-03-30 12:05:53,353 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:22
+2026-03-30 12:05:53,386 [WARNING] IDS-Engine: [HIGH] PORT_SCAN: Port scan detected: 15 unique ports in 5s | 192.168.56.101 -> 192.168.1.1:36462
+2026-03-30 12:05:53,441 [WARNING] IDS-Engine: [HIGH] ANOMALY_TRAFFIC_SPIKE: Anomaly: 31 pps from 192.168.56.101 (3.0x above baseline 10.2) | 192.168.56.101 -> 192.168.1.1:16802
+2026-03-30 12:05:53,864 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:53
+2026-03-30 12:05:53,865 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:53
+2026-03-30 12:05:54,379 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 192.168.1.1:5000
+2026-03-30 12:05:54,511 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 172.16.0.1:53
+2026-03-30 12:05:54,514 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:54] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:54,530 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:54] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:54,530 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:54] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:54,567 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 172.16.0.99 -> 192.168.1.1:22
+2026-03-30 12:05:54,651 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 10.0.0.1:3000
+2026-03-30 12:05:54,768 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 172.16.0.1:80
+2026-03-30 12:05:54,873 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.3 -> 192.168.1.1:443
+2026-03-30 12:05:55,243 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.16 -> 172.16.0.1:443
+2026-03-30 12:05:55,410 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:55] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:55,542 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.4 -> 172.16.0.1:443
+2026-03-30 12:05:55,648 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.23 -> 10.0.0.1:53
+2026-03-30 12:05:55,648 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.29 -> 192.168.1.1:80
+2026-03-30 12:05:55,721 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:55] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:55,731 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:55] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:55,797 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 4444 (possible backdoor/C2) | 172.16.0.99 -> 192.168.1.1:4444
+2026-03-30 12:05:55,888 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.28 -> 172.16.0.1:53
+2026-03-30 12:05:55,997 [WARNING] IDS-Engine: [HIGH] XMAS_SCAN: TCP XMAS Scan: FIN+PSH+URG flags set | 192.168.1.100 -> 10.0.0.1:725
+2026-03-30 12:05:56,194 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.22 -> 10.0.0.1:443
+2026-03-30 12:05:56,343 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.7 -> 10.0.0.1:5000
+2026-03-30 12:05:56,819 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.14 -> 192.168.1.1:80
+2026-03-30 12:05:56,917 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:56] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:56,920 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:56] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:56,925 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:56] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:57,103 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.8 -> 172.16.0.1:8080
+2026-03-30 12:05:57,225 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.26 -> 192.168.1.1:5000
+2026-03-30 12:05:57,425 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.10 -> 10.0.0.1:22
+2026-03-30 12:05:57,520 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.9 -> 10.0.0.1:80
+2026-03-30 12:05:57,520 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.21 -> 10.0.0.1:443
+2026-03-30 12:05:57,804 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:57] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:57,854 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.25 -> 172.16.0.1:80
+2026-03-30 12:05:57,854 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.19 -> 192.168.1.1:5000
+2026-03-30 12:05:58,015 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 4444 (possible backdoor/C2) | 10.10.10.5 -> 192.168.1.1:4444
+2026-03-30 12:05:58,091 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.18 -> 192.168.1.1:3000
+2026-03-30 12:05:58,107 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:58] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:58,107 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:58] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:58,366 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.27 -> 192.168.1.1:3000
+2026-03-30 12:05:58,366 [WARNING] IDS-Engine: [MEDIUM] SUSPICIOUS_PORT: Traffic on suspicious port 6667 (possible backdoor/C2) | 192.168.1.100 -> 192.168.1.1:6667
+2026-03-30 12:05:58,508 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.24 -> 172.16.0.1:8080
+2026-03-30 12:05:58,508 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.12 -> 10.0.0.1:8080
+2026-03-30 12:05:58,815 [WARNING] IDS-Engine: [CRITICAL] BRUTE_FORCE_SSH: SSH Brute Force Attempt: 10 attempts in 10s | 192.168.56.101 -> 172.16.0.1:22
+2026-03-30 12:05:59,050 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.11 -> 192.168.1.1:3000
+2026-03-30 12:05:59,378 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:59] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:05:59,434 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:59] "GET /api/alerts?limit=80 HTTP/1.1" 200 -
+2026-03-30 12:05:59,497 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:05:59] "GET /api/packets?limit=30 HTTP/1.1" 200 -
+2026-03-30 12:05:59,535 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.5 -> 172.16.0.1:22
+2026-03-30 12:05:59,595 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.20 -> 192.168.1.1:8080
+2026-03-30 12:05:59,839 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.17 -> 172.16.0.1:443
+2026-03-30 12:05:59,839 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.15 -> 192.168.1.1:80
+2026-03-30 12:06:00,137 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.6 -> 10.0.0.1:443
+2026-03-30 12:06:00,270 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.2 -> 192.168.1.1:53
+2026-03-30 12:06:00,326 [INFO] werkzeug: 127.0.0.1 - - [30/Mar/2026 12:06:00] "GET /api/stats HTTP/1.1" 200 -
+2026-03-30 12:06:00,352 [WARNING] IDS-Engine: [HIGH] NULL_SCAN: TCP Null Scan: packet with no flags set | 192.168.1.13 -> 192.168.1.1:80
